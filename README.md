@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1483352964.svg)](https://doi.org/10.5281/zenodo.24828127)
 # QMedDiag-ML
 
 ## Quantum-Inspired Feature Encoding and Kernel Learning for Calibrated Early Disease Risk Prediction
