@@ -1,4 +1,3 @@
-"""Convenience orchestration; skips no requested dataset silently."""
 import argparse,subprocess,sys
 from pathlib import Path
 
