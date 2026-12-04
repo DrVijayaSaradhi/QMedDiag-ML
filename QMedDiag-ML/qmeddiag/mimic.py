@@ -1,11 +1,3 @@
-"""Configurable 24-hour MIMIC-IV v2.2 cohort extraction.
-
-Uses raw PostgreSQL events with chart/store time bounds and MIT-LCP Charlson
-concept for PRIOR completed admissions only. The full paper item dictionary
-was not supplied; the explicit defaults below are proposed reproducible choices.
-Audit item labels/units before conducting publication experiments.
-"""
-from pathlib import Path
 import csv,json,os,re
 
 # name -> (itemids, lower plausible bound, upper plausible bound). No label is used.
