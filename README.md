@@ -199,25 +199,45 @@ Figures are saved in PNG, PDF and SVG formats.
 ## Project Structure
 
 ```text
+## Project Structure
+
+```text
 QMedDiag-ML/
 │
+├── configs/
+│   ├── fixed_method.yaml
+│   ├── mimic.yaml
+│   ├── parkinsons.yaml
+│   ├── synthetic.yaml
+│   └── thyroid.yaml
+│
 ├── qmeddiag/
+│   ├── __main__.py
+│   ├── cli.py
+│   ├── config.py
 │   ├── datasets.py
-│   ├── preprocessing.py
-│   ├── representation.py
-│   ├── models.py
-│   ├── calibration/
+│   ├── experiment.py
 │   ├── explain.py
 │   ├── metrics.py
-│   ├── experiment.py
+│   ├── mimic.py
+│   ├── models.py
+│   ├── preprocessing.py
+│   ├── reliability.py
+│   ├── report.py
+│   ├── representation.py
 │   ├── robustness.py
-│   └── report.py
+│   ├── splitting.py
+│   └── statistics.py
 │
-├── configs/
 ├── scripts/
-├── sql/
+│   └── run_all_experiments.py
 │
-├── requirements.txt
+├── sql/
+│   ├── extract_mimic_iv.sql
+│   └── feature_dictionary.csv
+│
 ├── pyproject.toml
+├── requirements.txt
 └── README.md
+```
 ```
