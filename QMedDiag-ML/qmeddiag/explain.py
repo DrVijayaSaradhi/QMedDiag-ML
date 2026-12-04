@@ -1,4 +1,3 @@
-"""Kernel SHAP over original variables; no latent-feature attribution shortcut."""
 import numpy as np
 import pandas as pd
 from pathlib import Path
