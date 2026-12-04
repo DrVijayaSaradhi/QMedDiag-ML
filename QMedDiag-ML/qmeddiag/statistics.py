@@ -1,4 +1,3 @@
-"""Patient-level paired inference, conditional on the fitted predictions."""
 import numpy as np
 import pandas as pd
 from scipy.stats import rankdata,norm
