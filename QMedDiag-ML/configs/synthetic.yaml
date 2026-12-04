@@ -1,4 +1,3 @@
-# Dataset-specific overrides; profile selected via CLI.
 r: 18
 k: 8
 prototypes: 24
