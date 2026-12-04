@@ -22,9 +22,9 @@ The framework integrates Sparse PCA, deterministic sine–cosine encoding, kerne
 ## Project Structure
 
 ```text
+
 ## Project Structure
 
-```text
 QMedDiag-ML/
 │
 ├── configs/
@@ -62,6 +62,7 @@ QMedDiag-ML/
 ├── pyproject.toml
 ├── requirements.txt
 └── README.md
+
 ## Datasets
 
 The framework supports three clinical benchmark datasets.
