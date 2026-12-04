@@ -1,6 +1,0 @@
-{
-  "provenance": "User-supplied manuscript abstract; reference only; not independently reproduced or used by the program",
-  "mimic": {"auroc": 0.892, "auprc": 0.476, "ece": 0.031, "calibration_slope": 0.97, "reported_patients": 42276},
-  "parkinsons": {"auroc": 0.953, "auprc": 0.944, "ece": 0.024, "calibration_slope": 0.94, "reported_patients": 252},
-  "thyroid": {"auroc": 0.872, "auprc": 0.711, "ece": 0.036, "calibration_slope": 0.91, "reported_patients": 383}
-}
