@@ -1,4 +1,3 @@
-"""Generate tables and figures from completed experiment outputs, never reference scores."""
 from pathlib import Path
 import json
 import numpy as np
