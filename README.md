@@ -6,8 +6,6 @@ QMedDiag-ML is a trust-aware, quantum-inspired machine learning framework for ca
 
 The framework integrates Sparse PCA, deterministic sine–cosine encoding, kernel similarity learning, neural prediction, probability calibration, uncertainty estimation, and SHAP-based explainability.
 
-All computations run on classical CPU/GPU hardware.
-
 ## Key Features
 
 - Leakage-aware data preprocessing
@@ -21,6 +19,49 @@ All computations run on classical CPU/GPU hardware.
 - Robustness evaluation
 - Multiple machine learning baseline comparisons
 
+## Project Structure
+
+```text
+## Project Structure
+
+```text
+QMedDiag-ML/
+│
+├── configs/
+│   ├── fixed_method.yaml
+│   ├── mimic.yaml
+│   ├── parkinsons.yaml
+│   ├── synthetic.yaml
+│   └── thyroid.yaml
+│
+├── qmeddiag/
+│   ├── __main__.py
+│   ├── cli.py
+│   ├── config.py
+│   ├── datasets.py
+│   ├── experiment.py
+│   ├── explain.py
+│   ├── metrics.py
+│   ├── mimic.py
+│   ├── models.py
+│   ├── preprocessing.py
+│   ├── reliability.py
+│   ├── report.py
+│   ├── representation.py
+│   ├── robustness.py
+│   ├── splitting.py
+│   └── statistics.py
+│
+├── scripts/
+│   └── run_all_experiments.py
+│
+├── sql/
+│   ├── extract_mimic_iv.sql
+│   └── feature_dictionary.csv
+│
+├── pyproject.toml
+├── requirements.txt
+└── README.md
 ## Datasets
 
 The framework supports three clinical benchmark datasets.
@@ -196,48 +237,4 @@ Each experiment generates a separate output directory containing:
 
 Figures are saved in PNG, PDF and SVG formats.
 
-## Project Structure
-
-```text
-## Project Structure
-
-```text
-QMedDiag-ML/
-│
-├── configs/
-│   ├── fixed_method.yaml
-│   ├── mimic.yaml
-│   ├── parkinsons.yaml
-│   ├── synthetic.yaml
-│   └── thyroid.yaml
-│
-├── qmeddiag/
-│   ├── __main__.py
-│   ├── cli.py
-│   ├── config.py
-│   ├── datasets.py
-│   ├── experiment.py
-│   ├── explain.py
-│   ├── metrics.py
-│   ├── mimic.py
-│   ├── models.py
-│   ├── preprocessing.py
-│   ├── reliability.py
-│   ├── report.py
-│   ├── representation.py
-│   ├── robustness.py
-│   ├── splitting.py
-│   └── statistics.py
-│
-├── scripts/
-│   └── run_all_experiments.py
-│
-├── sql/
-│   ├── extract_mimic_iv.sql
-│   └── feature_dictionary.csv
-│
-├── pyproject.toml
-├── requirements.txt
-└── README.md
-```
 ```
