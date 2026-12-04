@@ -1,4 +1,3 @@
-"""Predictors. Deep baselines are independently implemented reference-style models."""
 import random, time
 import numpy as np
 import torch
