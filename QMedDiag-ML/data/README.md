@@ -1,1 +1,0 @@
-No data are bundled. Obtain the official UCI CSVs or authorized MIMIC-IV v2.2 data following README and sql/README.md. This folder is gitignored except for this file. Never commit restricted patient data or generated patient-level outputs.
