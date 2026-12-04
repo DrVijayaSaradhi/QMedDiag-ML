@@ -237,4 +237,8 @@ Each experiment generates a separate output directory containing:
 
 Figures are saved in PNG, PDF and SVG formats.
 
-```
+## Citation
+
+**QMedDiag-ML: Quantum-Inspired Feature Encoding and Kernel Learning for Calibrated Early Disease Risk Prediction.**
+
+....
