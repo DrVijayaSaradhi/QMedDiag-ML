@@ -1,0 +1,3 @@
+# Dataset-specific overrides; profile selected via CLI.
+r: 150
+k: 32

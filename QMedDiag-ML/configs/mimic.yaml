@@ -1,0 +1,5 @@
+# Dataset-specific overrides; profile selected via CLI.
+r: 180
+k: 64
+prototypes: 512
+batch_size: 256

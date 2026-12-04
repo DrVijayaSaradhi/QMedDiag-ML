@@ -1,0 +1,27 @@
+# Manuscript fixed parameters; select dataset-specific dimensions via dataset default.
+variance: 0.01
+correlation: 0.9
+sparse_alpha: 1.0
+sparse_iter: 1000
+sparse_tol: 1.0e-08
+ridge: 0.01
+alpha: 0.75
+epsilon: 1.0e-08
+width:
+- 128
+- 64
+dropout: 0.3
+lr: 0.001
+weight_decay: 0.0001
+epochs: 100
+patience: 10
+mc_passes: 30
+ece_bins: 15
+calibration: temperature
+seeds:
+- 11
+- 21
+- 42
+- 84
+- 100
+split_seed: 2024
