@@ -103,62 +103,17 @@ git clone https://github.com/DrVijayaSaradhi/QMedDiag-ML.git
 cd QMedDiag-ML
 ```
 
-### 2. Create Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-### 3. Activate Environment
-
-**Windows**
-
-```bash
-.venv\Scripts\activate
-```
-
-**Linux/macOS**
-
-```bash
-source .venv/bin/activate
-```
-
-### 4. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 5. Run Tests
+### 4. Run Tests
 
 ```bash
 python -m pytest -q
-```
-## Getting Started
-
-Download the available datasets:
-
-```bash
-python -m qmeddiag download --dataset all
-```
-
-Audit the Parkinson's dataset:
-
-```bash
-python -m qmeddiag audit --dataset parkinsons --csv data/pd_speech_features.csv
-```
-
-Run Parkinson's disease classification:
-
-```bash
-python -m qmeddiag run --dataset parkinsons --csv data/pd_speech_features.csv --profile standard --output outputs/pd --report
-```
-
-Run thyroid cancer recurrence prediction:
-
-```bash
-python -m qmeddiag run --dataset thyroid --csv data/Thyroid_Diff.csv --profile standard --thyroid-mode pretreatment --output outputs/thyroid --report
 ```
 
 ## MIMIC-IV Database Setup
