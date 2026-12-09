@@ -22,10 +22,6 @@ The framework integrates Sparse PCA, deterministic sine–cosine encoding, kerne
 
 ## Project Structure
 
-```text
-
-## Project Structure
-
 QMedDiag-ML/
 │
 ├── configs/
@@ -206,20 +202,6 @@ The framework provides:
 
 ```bash
 python -m qmeddiag run --dataset thyroid --profile publication --suite full --output outputs/thyroid_full --robust --explain-all --learning-curve --report --save-models
-```
-
-Available suites:
-
-- `core`
-- `baselines`
-- `kernels`
-- `ablation`
-- `full`
-
-For additional command options:
-
-```bash
-python -m qmeddiag run --help
 ```
 
 ## Output Structure
