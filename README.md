@@ -103,14 +103,14 @@ git clone https://github.com/DrVijayaSaradhi/QMedDiag-ML.git
 cd QMedDiag-ML
 ```
 
-### 3. Install Dependencies
+### 2. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 4. Run Tests
+### 3. Run Tests
 
 ```bash
 python -m pytest -q
