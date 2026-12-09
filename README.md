@@ -20,8 +20,11 @@ The framework integrates Sparse PCA, deterministic sine–cosine encoding, kerne
 - Robustness evaluation
 - Multiple machine learning baseline comparisons
 
+# QMedDiag-ML
+
 ## Project Structure
 
+```text
 QMedDiag-ML/
 │
 ├── configs/
@@ -60,9 +63,8 @@ QMedDiag-ML/
 ├── requirements.txt
 └── README.md
 ```
-## Datasets
 
-The framework supports three clinical benchmark datasets.
+## Datasets
 
 | Dataset | Prediction Task |
 |---|---|
@@ -72,7 +74,7 @@ The framework supports three clinical benchmark datasets.
 
 ### Dataset Sources
 
-- [MIMIC-IV](https://physionet.org/content/mimiciv/2.2/)
+- [MIMIC-IV – PhysioNet](https://physionet.org/content/mimiciv/2.2/)
 - [Parkinson's Disease Classification – UCI](https://archive.ics.uci.edu/dataset/470/parkinson+s+disease+classification)
 - [Differentiated Thyroid Cancer Recurrence – UCI](https://archive.ics.uci.edu/dataset/915/differentiated+thyroid+cancer+recurrence)
 
@@ -90,45 +92,49 @@ The framework supports three clinical benchmark datasets.
 
 ## Installation
 
-**Requirements:** Python 3.10 or later. Python 3.10/3.11 is recommended.
+### Requirements
 
-Clone the repository:
+Python 3.10 or later (Python 3.10/3.11 recommended).
 
-Create a virtual environment:
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/DrVijayaSaradhi/QMedDiag-ML.git
+cd QMedDiag-ML
+```
+
+### 2. Create Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate the environment.
+### 3. Activate Environment
 
-**Windows:**
+**Windows**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-**Linux/macOS:**
+**Linux/macOS**
 
 ```bash
 source .venv/bin/activate
 ```
 
-Install dependencies:
+### 4. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Run the tests:
+### 5. Run Tests
 
 ```bash
 python -m pytest -q
 ```
-
-For GPU execution, install a compatible PyTorch version from [PyTorch](https://pytorch.org/).
-
 ## Getting Started
 
 Download the available datasets:
